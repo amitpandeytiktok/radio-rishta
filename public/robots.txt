@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rishtaradio.techwaveacademy.com/sitemap.xml

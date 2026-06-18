@@ -1,0 +1,27 @@
+name: Refresh Rishta Radio
+
+# Rebuilds the on-air program. The रिश्ता ज्ञान half is authored and merely
+# rotated daily; only the daily love rashifal calls Groq once per day (cached
+# per day), and unchanged audio is re-used — so this stays inside the free tier.
+# Running a few times a day simply catches the IST midnight day-rollover.
+
+on:
+  schedule:
+    - cron: "20 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger program refresh
+        run: |
+          code=$(curl -s -m 230 -o /tmp/refresh.json -w "%{http_code}" \
+            "https://rishtaradio.techwaveacademy.com/api/refresh?key=${{ secrets.REFRESH_KEY }}")
+          echo "HTTP $code"
+          cat /tmp/refresh.json || true
+          echo
+          test "$code" = "200"

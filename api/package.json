@@ -1,0 +1,9 @@
+{
+  "name": "rishta-radio-api",
+  "version": "1.0.0",
+  "description": "Azure Functions backend for Rishta Radio (rishtaradio.techwaveacademy.com) — a 24x7 Hindi relationship-wisdom & daily love-rashifal station hosted by AI Pandit.",
+  "main": "playlist/index.js",
+  "dependencies": {
+    "@azure/storage-blob": "^12.17.0"
+  }
+}

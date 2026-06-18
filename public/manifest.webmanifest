@@ -1,0 +1,13 @@
+{
+  "name": "Rishta Radio",
+  "short_name": "Rishta Radio",
+  "description": "रिश्तों का ज्ञान और हर राशि का आज का प्रेम राशिफल — AI Pandit की आवाज़ में, 24×7 हिंदी में।",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#16040b",
+  "theme_color": "#16040b",
+  "lang": "hi",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
